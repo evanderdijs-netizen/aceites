@@ -1,0 +1,100 @@
+{
+  "package": "Aceites, Filtros y Más — assets web",
+  "generated": "2026-08-14",
+  "policy": "Recortes y optimización deterministas. Sin generación, stock ni reconstrucción de logos/etiquetas.",
+  "assets": [
+    {
+      "file": "brand/logo-aceites-filtros-y-mas.png",
+      "section": "Header / identidad",
+      "usage": "Logo real; preferir sobre fondo oscuro.",
+      "source": 19
+    },
+    {
+      "file": "hero/hero-productos-reales.webp",
+      "section": "Hero",
+      "usage": "Composición auténtica de productos confirmados; usar con copy HTML/CSS.",
+      "source": 12
+    },
+    {
+      "file": "products/aceites-sinteticos-liqui-moly.webp",
+      "section": "Productos / sintéticos",
+      "usage": "Card de categoría; no inferir disponibilidad actual.",
+      "source": 20,
+      "warning": "El original contenía precios; fueron excluidos del recorte."
+    },
+    {
+      "file": "products/aceites-semisinteticos-motul-valvoline.webp",
+      "section": "Productos / semisintéticos",
+      "usage": "Card de categoría; no inferir disponibilidad actual.",
+      "source": 21,
+      "warning": "El original contenía precios; fueron excluidos del recorte."
+    },
+    {
+      "file": "products/filtros-millard-senfineco.webp",
+      "section": "Productos / filtros",
+      "usage": "Card de categoría; referencias visibles son ejemplos concretos.",
+      "source": 15
+    },
+    {
+      "file": "products/refrigerantes-dr-care.webp",
+      "section": "Productos / refrigerantes",
+      "usage": "Card de categoría con envases reales.",
+      "source": 19
+    },
+    {
+      "file": "products/aditivo-liqui-moly-oil-system-cleaner.webp",
+      "section": "Productos / aditivos",
+      "usage": "Card de categoría sobre fondo neutro; etiqueta preservada.",
+      "source": 4
+    },
+    {
+      "file": "location/local-fachada.webp",
+      "section": "Ubicación",
+      "usage": "Foto principal del negocio real.",
+      "source": 27
+    },
+    {
+      "file": "location/local-evento-mobil.webp",
+      "section": "Confianza / ubicación",
+      "usage": "Foto secundaria del local durante activación Mobil.",
+      "source": 28
+    },
+    {
+      "file": "reviews/resena-eliel-miotto.webp",
+      "section": "Referencia de reseña",
+      "usage": "Fuente; reconstruir tarjeta en HTML y citar extracto fiel.",
+      "source": 22
+    },
+    {
+      "file": "reviews/resena-carlos-vargas.webp",
+      "section": "Referencia de reseña",
+      "usage": "Fuente; reconstruir tarjeta en HTML.",
+      "source": 23
+    },
+    {
+      "file": "reviews/resena-guillermo-matos.webp",
+      "section": "Referencia de reseña",
+      "usage": "Fuente; muestra 4/5 estrellas, conservar exactitud.",
+      "source": 24
+    },
+    {
+      "file": "reviews/resena-juan-lans.webp",
+      "section": "Referencia de reseña",
+      "usage": "Fuente; reconstruir tarjeta en HTML.",
+      "source": 25
+    },
+    {
+      "file": "reviews/resena-francisco-m.webp",
+      "section": "Referencia de reseña",
+      "usage": "Fuente; reconstruir tarjeta en HTML sin ampliar afirmaciones.",
+      "source": 26
+    }
+  ],
+  "global_warnings": [
+    "No publicar precios visibles en los originales como precios vigentes.",
+    "No afirmar distribuidor oficial, partner o representante autorizado.",
+    "No usar capturas de reseñas como tarjetas finales; construirlas en HTML/CSS.",
+    "No afirmar stock o disponibilidad sin verificación actual.",
+    "Las marcas aparecen en material del negocio; esto no prueba relación comercial oficial."
+  ]
+}

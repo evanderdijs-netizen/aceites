@@ -1,0 +1,455 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Aceites, Filtros y Más | Cotiza para tu carro</title>
+  <meta name="description" content="Aceites, filtros, refrigerantes y aditivos para tu carro en La California Norte, Caracas. Cotiza por WhatsApp y recibe asesoría personalizada." />
+  <meta name="theme-color" content="#0b0b0c" />
+
+  <!-- Open Graph / previsualización al compartir (ej. WhatsApp). Sin URL canónica todavía:
+       se añadirá cuando exista la dirección definitiva de despliegue en Vercel. -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Aceites, Filtros y Más" />
+  <meta property="og:title" content="Aceites, Filtros y Más | Cotiza para tu carro" />
+  <meta property="og:description" content="Aceites, filtros, refrigerantes y aditivos para tu carro en La California Norte, Caracas. Cotiza por WhatsApp y recibe asesoría personalizada." />
+  <meta property="og:image" content="public/assets/hero/hero-premium-v2.jpg" />
+  <meta property="og:image:width" content="1600" />
+  <meta property="og:image:height" content="900" />
+  <meta property="og:locale" content="es_VE" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Aceites, Filtros y Más | Cotiza para tu carro" />
+  <meta name="twitter:description" content="Aceites, filtros, refrigerantes y aditivos para tu carro en La California Norte, Caracas." />
+  <meta name="twitter:image" content="public/assets/hero/hero-premium-v2.jpg" />
+
+  <link rel="icon" href="public/assets/brand/logo-aceites-filtros-y-mas.png" type="image/png" />
+  <link rel="preload" as="image" href="public/assets/hero/hero-premium-v2.jpg" fetchpriority="high" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Saltar al contenido principal</a>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a href="#inicio" class="brand">
+        <img src="public/assets/brand/logo-aceites-filtros-y-mas.png" alt="Aceites, Filtros y Más" width="48" height="48" />
+        <span class="brand-name">Aceites, Filtros y Más</span>
+      </a>
+      <nav class="site-nav" aria-label="Secciones principales">
+        <a href="#productos">Productos</a>
+        <a href="#cambio-de-aceite">Cambio de aceite</a>
+        <a href="#delivery">Delivery</a>
+        <a href="#ubicacion">Ubicación</a>
+      </nav>
+      <a class="btn btn-primary btn-sm" data-wa data-wa-message="Hola, quiero cotizar productos para mi carro." href="#">
+        Cotizar <span aria-hidden="true">→</span>
+      </a>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- HERO -->
+    <section id="inicio" class="hero">
+      <div class="hero-media" role="img" aria-label="Aceites y lubricantes reales de las marcas que trabaja Aceites, Filtros y Más"></div>
+      <div class="hero-scrim"></div>
+      <div class="wrap hero-content">
+        <p class="eyebrow">Caracas · Atención personalizada</p>
+        <h1>Encuentra el <span class="hero-emphasis">aceite</span><br />y los filtros <span class="hero-highlight">correctos</span><br />para tu carro</h1>
+        <p class="lead">No pierdas tiempo buscando referencias. Cuéntanos qué vehículo tienes y te ayudamos a encontrar lo que necesitas.</p>
+        <a class="btn btn-primary btn-lg" href="#cotizar">
+          Cotizar para mi carro <span aria-hidden="true">→</span>
+        </a>
+        <ul class="hero-checks">
+          <li>Delivery en Caracas</li>
+          <li>Cambio de aceite en el local</li>
+          <li>Asesoría personalizada</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- COTIZADOR -->
+    <section id="cotizar" class="quote-section section">
+      <div class="wrap">
+        <p class="kicker">01 / Cotización rápida</p>
+        <h2>¿Qué necesita tu carro?</h2>
+        <p class="section-lead">Completa los datos que conozcas. Si no sabes alguno, no te preocupes: nosotros te ayudamos.</p>
+
+        <form id="quote-form" class="quote-form" novalidate>
+          <div class="quote-step">
+            <span class="step-badge" aria-hidden="true">1</span>
+            <h3>Cuéntanos sobre tu carro</h3>
+            <div class="field-grid">
+              <div class="field">
+                <label for="q-marca">Marca</label>
+                <input type="text" id="q-marca" name="marca" autocomplete="off" placeholder="Ej. Toyota" />
+              </div>
+              <div class="field">
+                <label for="q-modelo">Modelo</label>
+                <input type="text" id="q-modelo" name="modelo" autocomplete="off" placeholder="Ej. Corolla" />
+              </div>
+              <div class="field">
+                <label for="q-anio">Año</label>
+                <input type="text" inputmode="numeric" id="q-anio" name="anio" autocomplete="off" placeholder="Ej. 2018" />
+              </div>
+              <div class="field">
+                <label for="q-km">Kilometraje aproximado <span class="optional">(opcional)</span></label>
+                <input type="text" inputmode="numeric" id="q-km" name="kilometraje" autocomplete="off" placeholder="Ej. 85.000 km" />
+              </div>
+            </div>
+
+            <fieldset class="chip-group chip-group--compact">
+              <legend>¿Sabes qué motor tiene?</legend>
+              <label class="chip"><input type="radio" name="motor-sabe" value="si" /><span>Sí</span></label>
+              <label class="chip"><input type="radio" name="motor-sabe" value="no" /><span>No sé</span></label>
+            </fieldset>
+
+            <div class="field" id="motor-field" hidden>
+              <label for="q-motor">Motor</label>
+              <input type="text" id="q-motor" name="motor" autocomplete="off" placeholder="Ej. 1.8" />
+            </div>
+          </div>
+
+          <div class="quote-step">
+            <span class="step-badge" aria-hidden="true">2</span>
+            <h3>¿Qué necesitas?</h3>
+            <fieldset class="chip-group">
+              <legend class="sr-only">Selecciona lo que necesitas para tu carro</legend>
+              <label class="chip"><input type="checkbox" name="necesidad" value="Cambio de aceite" /><span>Cambio de aceite</span></label>
+              <label class="chip"><input type="checkbox" name="necesidad" value="Aceite" /><span>Aceite</span></label>
+              <label class="chip"><input type="checkbox" name="necesidad" value="Filtro de aceite" /><span>Filtro de aceite</span></label>
+              <label class="chip"><input type="checkbox" name="necesidad" value="Filtro de aire" /><span>Filtro de aire</span></label>
+              <label class="chip"><input type="checkbox" name="necesidad" value="Filtro de gasolina" /><span>Filtro de gasolina</span></label>
+              <label class="chip"><input type="checkbox" name="necesidad" value="Refrigerante" /><span>Refrigerante</span></label>
+              <label class="chip"><input type="checkbox" name="necesidad" value="Aditivos" /><span>Aditivos</span></label>
+              <label class="chip"><input type="checkbox" name="necesidad" value="Otro" /><span>Otro</span></label>
+              <label class="chip"><input type="checkbox" name="necesidad" value="No estoy seguro" /><span>No estoy seguro</span></label>
+            </fieldset>
+          </div>
+
+          <div class="quote-step">
+            <span class="step-badge" aria-hidden="true">3</span>
+            <h3>¿Qué quieres hacer?</h3>
+            <fieldset class="chip-group">
+              <legend class="sr-only">Selecciona una opción</legend>
+              <label class="chip"><input type="radio" name="intencion" value="Comprar los productos" /><span>Comprar los productos</span></label>
+              <label class="chip"><input type="radio" name="intencion" value="Hacer el cambio en el local" /><span>Hacer el cambio en el local</span></label>
+              <label class="chip"><input type="radio" name="intencion" value="Necesito delivery" /><span>Necesito delivery</span></label>
+              <label class="chip"><input type="radio" name="intencion" value="Quiero asesoría" /><span>Quiero asesoría</span></label>
+            </fieldset>
+          </div>
+
+          <div class="quote-help">
+            <p><strong>¿No sabes qué aceite o filtro lleva tu carro?</strong><br />No pasa nada. Nosotros te ayudamos.</p>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-lg" id="quote-submit">
+            Cotizar por WhatsApp <span aria-hidden="true">↗</span>
+          </button>
+          <p class="form-note">Sin registros ni esperas. Conversas directamente con nosotros.</p>
+        </form>
+      </div>
+    </section>
+
+    <!-- PRODUCTOS -->
+    <section id="productos" class="products section" aria-labelledby="productos-title">
+      <div class="wrap">
+        <p class="kicker">02 / Productos</p>
+        <h2 id="productos-title">¿Ya sabes qué estás buscando?</h2>
+
+        <ul class="product-grid">
+          <li class="product-card">
+            <a class="product-link" data-wa data-wa-message="Hola, quiero información sobre aceites." href="#">
+              <div class="product-media">
+                <img src="public/assets/products/aceites-sinteticos-liqui-moly.webp" alt="Envases de aceite Liqui Moly 0W-20 Molygen, presentaciones de 1 y 4 litros" loading="lazy" width="800" height="533" />
+              </div>
+              <div class="product-body">
+                <span class="product-index">01</span>
+                <h3>Aceites</h3>
+                <p>Sintéticos, semisintéticos y más</p>
+                <span class="product-arrow" aria-hidden="true">↗</span>
+              </div>
+            </a>
+          </li>
+          <li class="product-card">
+            <a class="product-link" data-wa data-wa-message="Hola, quiero información sobre filtros." href="#">
+              <div class="product-media product-media--cover">
+                <img src="public/assets/products/filters-cart-clean.jpg" alt="Carrito de compras con filtros de aceite" loading="lazy" width="1536" height="1024" />
+              </div>
+              <div class="product-body">
+                <span class="product-index">02</span>
+                <h3>Filtros</h3>
+                <p>Aceite, aire y gasolina</p>
+                <span class="product-arrow" aria-hidden="true">↗</span>
+              </div>
+            </a>
+          </li>
+          <li class="product-card">
+            <a class="product-link" data-wa data-wa-message="Hola, quiero información sobre refrigerantes." href="#">
+              <div class="product-media">
+                <img src="public/assets/products/refrigerantes-dr-care.webp" alt="Refrigerantes Dr. Care verde, rojo y premium en distintas presentaciones" loading="lazy" width="800" height="533" />
+              </div>
+              <div class="product-body">
+                <span class="product-index">03</span>
+                <h3>Refrigerantes</h3>
+                <p>Control de temperatura</p>
+                <span class="product-arrow" aria-hidden="true">↗</span>
+              </div>
+            </a>
+          </li>
+          <li class="product-card">
+            <a class="product-link" data-wa data-wa-message="Hola, quiero información sobre aditivos." href="#">
+              <div class="product-media">
+                <img src="public/assets/products/aditivo-liqui-moly-oil-system-cleaner.png" alt="Aditivo Liqui Moly Oil System Cleaner para limpieza interna de motor" loading="lazy" width="900" height="900" />
+              </div>
+              <div class="product-body">
+                <span class="product-index">04</span>
+                <h3>Aditivos</h3>
+                <p>Cuidado adicional para tu motor</p>
+                <span class="product-arrow" aria-hidden="true">↗</span>
+              </div>
+            </a>
+          </li>
+          <li class="product-card product-card--plain">
+            <a class="product-link" data-wa data-wa-message="Hola, quiero información sobre otros productos o accesorios." href="#">
+              <div class="product-body">
+                <span class="product-index">05</span>
+                <h3>Otros</h3>
+                <p>Accesorios y referencias adicionales</p>
+                <span class="product-arrow" aria-hidden="true">↗</span>
+              </div>
+            </a>
+          </li>
+        </ul>
+
+        <div class="products-footer">
+          <p>¿Buscas una marca, viscosidad o referencia específica? Pregúntanos por disponibilidad.</p>
+          <a class="btn btn-outline" data-wa data-wa-message="Hola, quiero consultar disponibilidad de una marca, viscosidad o referencia específica." href="#">
+            Consultar disponibilidad <span aria-hidden="true">→</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- MARCAS -->
+    <section class="brands section" aria-labelledby="marcas-title">
+      <div class="wrap">
+        <p class="kicker">03 / Marcas</p>
+        <h2 id="marcas-title">Marcas que mueven tu motor</h2>
+        <p class="section-lead">Trabajamos con marcas reconocidas para cuidar el rendimiento y la vida útil de tu carro.</p>
+
+        <ul class="brand-grid brand-grid--primary">
+          <li>Liqui Moly</li>
+          <li>Motul</li>
+          <li>Mobil</li>
+          <li>Valvoline</li>
+          <li>AMSOIL</li>
+          <li>ACDelco</li>
+          <li>Millard</li>
+          <li>Dr. Care</li>
+          <li class="brand-more">Y muchas más</li>
+        </ul>
+        <p class="fine-print">Consulta disponibilidad de marcas y referencias por WhatsApp.</p>
+      </div>
+    </section>
+
+    <!-- SERVICIO EN EL LOCAL -->
+    <section id="cambio-de-aceite" class="service-soon section">
+      <div class="wrap">
+        <p class="kicker">04 / Servicio</p>
+        <h2>¿Te toca cambio de aceite?</h2>
+        <p class="section-lead">Compra el aceite y los filtros que necesita tu carro y realiza el cambio directamente en nuestro local.</p>
+        <a class="btn btn-primary" data-wa data-wa-message="Hola, vengo de la página de Aceites, Filtros y Más y quisiera consultar por el servicio de cambio de aceite.&#10;&#10;Mi carro es:" href="#">
+          Quiero hacer mi cambio de aceite <span aria-hidden="true">↗</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- DELIVERY -->
+    <section id="delivery" class="delivery section">
+      <div class="wrap">
+        <p class="kicker">05 / Delivery</p>
+        <h2>¿No puedes venir? Te lo llevamos.</h2>
+        <p class="section-lead">Delivery en toda Caracas. Consulta disponibilidad, precio de tus productos y costo de envío directamente por WhatsApp.</p>
+        <a class="btn btn-primary btn-lg" data-wa data-wa-message="Hola, quiero pedir delivery." href="#">
+          Pedir delivery <span aria-hidden="true">→</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- RESEÑAS -->
+    <section class="reviews section" aria-labelledby="resenas-title">
+      <div class="wrap">
+        <p class="kicker">06 / Reseñas</p>
+        <h2 id="resenas-title">Lo que dicen quienes ya nos visitaron</h2>
+        <p class="section-lead">Opiniones compartidas por clientes en Google.</p>
+
+        <div class="review-featured">
+          <div class="review-head">
+            <span class="review-avatar review-avatar--lg" aria-hidden="true">E</span>
+            <div>
+              <p class="review-name">Eliel Miotto</p>
+              <p class="review-meta">Reseña de Google</p>
+            </div>
+          </div>
+          <div class="review-stars" role="img" aria-label="5 de 5 estrellas">★★★★★</div>
+          <p class="review-text review-text--featured">“Te asesoran para adquirir lo necesario dependiendo de las necesidades de tu carro y el kilometraje.”</p>
+        </div>
+
+        <ul class="review-grid">
+          <li class="review-card">
+            <div class="review-head">
+              <span class="review-avatar" aria-hidden="true">C</span>
+              <div>
+                <p class="review-name">Carlos Vargas</p>
+                <p class="review-meta">Reseña de Google</p>
+              </div>
+            </div>
+            <div class="review-stars" role="img" aria-label="5 de 5 estrellas">★★★★★</div>
+            <p class="review-text">“Excelente precios y calidad de productos.”</p>
+          </li>
+          <li class="review-card">
+            <div class="review-head">
+              <span class="review-avatar" aria-hidden="true">G</span>
+              <div>
+                <p class="review-name">Guillermo Matos</p>
+                <p class="review-meta">Reseña de Google</p>
+              </div>
+            </div>
+            <div class="review-stars" role="img" aria-label="4 de 5 estrellas">★★★★<span class="star-empty">★</span></div>
+            <p class="review-text">“Gran variedad de aceites, lubricantes y accesorios para el mantenimiento vehicular, buenos precios y excelente atención.”</p>
+          </li>
+          <li class="review-card">
+            <div class="review-head">
+              <span class="review-avatar" aria-hidden="true">J</span>
+              <div>
+                <p class="review-name">Juan Lans</p>
+                <p class="review-meta">Reseña de Google</p>
+              </div>
+            </div>
+            <div class="review-stars" role="img" aria-label="5 de 5 estrellas">★★★★★</div>
+            <p class="review-text">“Excelente producto y excelente atención, los recomiendo.”</p>
+          </li>
+          <li class="review-card">
+            <div class="review-head">
+              <span class="review-avatar" aria-hidden="true">F</span>
+              <div>
+                <p class="review-name">Francisco M.</p>
+                <p class="review-meta">Reseña de Google</p>
+              </div>
+            </div>
+            <div class="review-stars" role="img" aria-label="5 de 5 estrellas">★★★★★</div>
+            <p class="review-text">“Buena atención, excelente precio si pagas en divisa.”</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- VISÍTANOS -->
+    <section id="ubicacion" class="visit section">
+      <div class="wrap visit-grid">
+        <div class="visit-info">
+          <p class="kicker">07 / Visítanos</p>
+          <h2>Estamos en Caracas</h2>
+          <p class="visit-address">Av. Madrid, La California Norte, Local El Toldo Rojo, Caracas.</p>
+
+          <div class="visit-hours">
+            <h3>Horario de atención</h3>
+            <ul>
+              <li><span>Lunes a viernes</span><span>8:30 a.&nbsp;m. – 6:00 p.&nbsp;m.</span></li>
+              <li><span>Sábados y feriados</span><span>8:30 a.&nbsp;m. – 4:00 p.&nbsp;m.</span></li>
+            </ul>
+          </div>
+
+          <p class="visit-highlight">Cambio de aceite disponible en el local</p>
+
+          <a class="btn btn-outline" id="how-to-arrive" href="#" target="_blank" rel="noopener">
+            Cómo llegar <span aria-hidden="true">→</span>
+          </a>
+        </div>
+        <div class="visit-photo">
+          <img src="public/assets/location/local-fachada-hq.jpg" alt="Fachada del local Aceites, Filtros y Más, con toldo rojo y avisos de marcas, en La California Norte, Caracas" loading="lazy" width="1200" height="900" />
+        </div>
+      </div>
+    </section>
+
+    <!-- FACILIDADES DE PAGO -->
+    <section class="payments section">
+      <div class="wrap">
+        <p class="kicker">08 / Facilidades</p>
+        <h2>Paga como te resulte más cómodo</h2>
+        <p class="section-lead">Consulta las modalidades disponibles al momento de tu compra.</p>
+        <ul class="payments-grid">
+          <li><span class="payments-index">01</span>Pago móvil</li>
+          <li><span class="payments-index">02</span>Zelle</li>
+          <li><span class="payments-index">03</span>Efectivo</li>
+          <li><span class="payments-index">04</span>Divisas</li>
+          <li><span class="payments-index">05</span>Punto de venta</li>
+          <li><span class="payments-index">06</span>Cashea</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- MAYORISTAS -->
+    <section class="wholesale section">
+      <div class="wrap">
+        <p class="kicker">Próximamente</p>
+        <h2>¿Compras para tu negocio?</h2>
+        <p class="section-lead">Estamos preparando nuevas opciones para ventas al mayor. Si tienes taller, venta de repuestos, lubricentro o negocio relacionado, déjanos tus datos.</p>
+
+        <form id="wholesale-form" class="wholesale-form" novalidate>
+          <div class="field">
+            <label for="w-nombre">Nombre</label>
+            <input type="text" id="w-nombre" name="nombre" autocomplete="name" placeholder="Tu nombre" />
+          </div>
+          <div class="field">
+            <label for="w-negocio">Nombre del negocio</label>
+            <input type="text" id="w-negocio" name="negocio" autocomplete="organization" placeholder="Nombre de tu negocio" />
+          </div>
+          <div class="field">
+            <label for="w-whatsapp">WhatsApp</label>
+            <input type="tel" id="w-whatsapp" name="whatsapp" autocomplete="tel" placeholder="Tu número de WhatsApp" />
+          </div>
+          <button type="submit" class="btn btn-primary btn-lg">
+            Quiero información mayorista <span aria-hidden="true">→</span>
+          </button>
+        </form>
+      </div>
+    </section>
+
+    <!-- CTA FINAL -->
+    <section class="final-cta">
+      <div class="wrap">
+        <p class="kicker kicker--light">Estamos para orientarte</p>
+        <h2>Tu carro necesita lo correcto.<br />Nosotros te ayudamos a encontrarlo.</h2>
+        <p>Aceites, filtros, refrigerantes y más para mantener tu carro rodando como debe ser.</p>
+        <a class="btn btn-light btn-lg" data-wa data-wa-message="Hola, quiero cotizar productos para mi carro." href="#">
+          Cotizar por WhatsApp <span aria-hidden="true">↗</span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <div>
+        <img src="public/assets/brand/logo-aceites-filtros-y-mas.png" alt="Aceites, Filtros y Más" width="40" height="40" loading="lazy" />
+        <p>Caracas, Venezuela · Aceites, filtros y más para tu carro.</p>
+      </div>
+      <div class="footer-contact">
+        <a data-wa data-wa-message="Hola, quiero cotizar productos para mi carro." href="#">+58 424-2719349</a>
+        <a href="https://instagram.com/aceitesfiltrosymas" target="_blank" rel="noopener">@aceitesfiltrosymas</a>
+      </div>
+    </div>
+    <p class="footer-copy">© 2026 Aceites, Filtros y Más</p>
+  </footer>
+
+  <a class="whatsapp-fab" data-wa data-wa-message="Hola, quiero cotizar productos para mi carro." href="#" aria-label="Escríbenos por WhatsApp">
+    <svg viewBox="0 0 32 32" width="26" height="26" aria-hidden="true" focusable="false">
+      <path fill="currentColor" d="M16.02 3C9.4 3 4 8.4 4 15.02c0 2.4.7 4.6 1.9 6.5L4 29l7.7-1.8c1.8 1 3.9 1.5 6.3 1.5C22.6 28.7 28 23.3 28 16.7 28 10.1 22.6 3 16.02 3zm0 23.1c-2 0-3.9-.5-5.5-1.5l-.4-.2-4.6 1.1 1.1-4.5-.3-.4c-1.1-1.7-1.7-3.7-1.7-5.8 0-5.6 4.6-10.2 10.4-10.2 5.7 0 10.4 4.6 10.4 10.3 0 5.6-4.7 10.2-10.4 10.2zm5.7-7.6c-.3-.2-1.8-.9-2.1-1-.3-.1-.5-.2-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.2-1.2-.5-2.3-1.5-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6.1-.1.3-.3.4-.5.2-.2.2-.3.3-.5.1-.2.1-.4 0-.6-.1-.2-.7-1.7-1-2.3-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.4 0 1.4 1 2.8 1.2 3 .1.2 2.1 3.2 5 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.3-.7.3-1.3.2-1.4-.1-.2-.3-.2-.6-.4z"/>
+    </svg>
+  </a>
+
+  <script src="main.js" defer></script>
+</body>
+</html>

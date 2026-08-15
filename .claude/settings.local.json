@@ -1,0 +1,36 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm -v)",
+      "Bash(echo \"--- Check zip exists ---\" *)",
+      "PowerShell(powershell -ExecutionPolicy Bypass -File \"C:\\\\Users\\\\evand\\\\aceites\\\\servir-local.ps1\")",
+      "Bash(curl -s -o /dev/null -w \"index: %{http_code}\\\\n\" http://localhost:8080/index.html)",
+      "Bash(curl -s -o /dev/null -w \"style: %{http_code}\\\\n\" http://localhost:8080/style.css)",
+      "Bash(curl -s -o /dev/null -w \"main.js: %{http_code}\\\\n\" http://localhost:8080/main.js)",
+      "Bash(curl -s -o /dev/null -w \"status: %{http_code}\\\\n\" --max-time 3 http://localhost:8080/index.html)",
+      "Bash(grep -n \"#[0-9a-fA-F]\\\\{3,6\\\\}\" style.css)",
+      "Bash(curl -s -o /dev/null -w \"servidor local activo, status: %{http_code}\\\\n\" http://localhost:8080/index.html)",
+      "Bash(diff deploy/index.html index.html)",
+      "Bash(diff deploy/style.css style.css)",
+      "Bash(diff deploy/main.js main.js)",
+      "Read(//c/Users/evand/aceites/**)",
+      "Bash(curl -s -o /dev/null -w \"servidor local activo: %{http_code}\\\\n\" http://localhost:8080/index.html)",
+      "Read(//c/Users/evand/**)",
+      "Read(//c/Users/evand/OneDrive/Imágenes/**)",
+      "Bash(curl -s -o /dev/null -w \"status: %{http_code}\\\\n\" http://localhost:8080/index.html)",
+      "Bash(curl -s -o /dev/null -w \"hero nuevo: %{http_code}\\\\n\" \"http://localhost:8080/public/assets/hero/hero-premium-v2.jpg\")",
+      "Bash(curl -s -o /dev/null -w \"filtros nuevo: %{http_code}\\\\n\" \"http://localhost:8080/public/assets/products/filters-cart-clean.jpg\")",
+      "Bash(curl -s -o /dev/null -w \"hero viejo \\(respaldo\\): %{http_code}\\\\n\" \"http://localhost:8080/public/assets/hero/hero-productos-reales.webp\")",
+      "Bash(curl -s -o /dev/null -w \"filtros viejo \\(respaldo\\): %{http_code}\\\\n\" \"http://localhost:8080/public/assets/products/filtros-millard-senfineco.webp\")",
+      "Bash(cd \"C:/Users/evand/aceites\" && stat -c '%y %n' deploy/index.html deploy/style.css deploy/main.js *)",
+      "Bash(echo \"exit:$?\")",
+      "Bash(cp index.html deploy/index.html)",
+      "Bash(cp style.css deploy/style.css)",
+      "Bash(cp main.js deploy/main.js)",
+      "Bash(rm -rf deploy/public)",
+      "Bash(cp -r public deploy/public)",
+      "Bash(rm \"deploy/public/assets/hero/WhatsApp Image 2026-08-15 at 8.16.49 AM.jpeg\")",
+      "Bash(rm \"deploy/public/assets/products/WhatsApp Image 2026-08-15 at 8.21.27 AM.jpeg\")"
+    ]
+  }
+}
